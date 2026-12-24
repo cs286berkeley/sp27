@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- HIDDEN DRAFT: keeps search engines from indexing the page. Remove this line when the site goes public. -->
+    <meta name="robots" content="noindex, nofollow">
+    <title>CS286 Graduate Data Systems @ Berkeley (Spring 2027) | CS286</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="banner">
+        <img src="berkeley-seal.png" alt="UC Berkeley Seal" class="seal">
+        <div class="banner-text">
+            <h1>CS286</h1>
+            <p>Graduate Data Systems @ Berkeley</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>CS286 Graduate Data Systems @ Berkeley (Spring 2027)</h1>
+            
+            <div class="course-info">
+                <p><strong>When</strong>: <em>Monday/Wednesday 11:00 AM-12:29 PM</em></p>
+                <p><strong>Where</strong>: <em>Gateway B1026</em></p>
+                <p><strong>Instructor</strong>: <a href="https://people.eecs.berkeley.edu/~adityagp/" target="_blank">Aditya Parameswaran</a></p>
+                <p><strong>GSIs</strong>: <a href="https://bhavyac16.github.io/" target="_blank">Bhavya Chopra</a> and <a href="https://skejriwal44.github.io/" target="_blank">Shubham Agarwal</a></p>
+                <p><strong>Office Hours:</strong> TBD</p>
+            </div>
+        </header>
+
+        <section id="description">
+            <h2>Course Description</h2>
+            <p>
+                The data systems field, with its roots
+                in database systems, 
+                has been exploring issues in 
+                data storage, management, processing, and analysis for over 50 years. 
+                Over this time, it has evolved from supporting 
+                business record-keeping to becoming 
+                <em>a foundational pillar of modern computing</em>.
+                Data systems today underpin nearly every end-user application, 
+                enable insight discovery over massive datasets, 
+                and have given rise to several multi-billion-dollar industries. 
+                In our data-rich 21st century, 
+                the lessons of the field apply 
+                increasingly broadly across computing and beyond.
+            </p>
+            <p>
+                Indeed, the data systems field—by virtue of its focus on humans and applications interacting with data at scale—represents <strong>a natural cross-section of computer science</strong>. 
+                The field spans and integrates ideas from systems, theory, programming languages, computer architecture, and human–computer interaction, among others. 
+                As such, it serves as a <em>unifying lens</em> through which many fundamental trade-offs in computing can be understood.
+            </p>
+            <p>
+                In this course we will study a range of papers 
+                from both the distant and recent past. 
+                Given the breadth of the field, it is not possible to cover it comprehensively. 
+                Our focus will largely be on <strong>core topics in data systems</strong>
+                that are still relevant today. 
+                While the emphasis will be on more systems-oriented perspectives, 
+                we will not shy away from theoretical results where relevant. 
+                The readings will mix <em>classic papers that have stood the test of time</em>, 
+                alongside <em>emerging new topics</em>, 
+                and revisit topics that may be <em>ripe 
+                for revival</em> given current technology trends.
+            </p>
+        </section>
+
+        <section id="prerequisites">
+            <h2>Prerequisites</h2>
+            <p>
+                The class is open to <strong>graduate students, as well as advanced undergraduates</strong>. 
+                If you're an undergraduate and would like to enroll, 
+                please fill out the enrollment form (link to be posted). <!-- TODO sp27: add new undergrad enrollment form link -->  
+                I am happy to consider undergraduates 
+                who have adequate background, especially with CS 186 (and possibly Data 101) and CS 162. 
+                Experience taking a graduate research class such as CS 262 or 
+                experience working on research in data systems/hands-on development
+                with data systems is a plus.
+            </p>
+            <p>
+                If this is your first exposure to a graduate paper-reading-oriented class, here are some useful references: 
+                <a href="https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf">How to Read a Paper</a> and 
+                <a href="https://people.inf.ethz.ch/troscoe/pubs/review-writing.pdf">Writing Reviews for Systems Conferences</a>.
+            </p>
+        </section>
+
+        <section id="format">
+            <h2>Course Format</h2>
+            <p>
+                <strong>This is a graduate seminar, and student participation is a key part of the experience. The course will be held in-person, and regular attendance is mandatory.</strong>
+            </p>
+            <p>
+                The bulk of the course will involve learning from research papers, both classics and recent results. Students will be expected to <strong>read papers in advance of class</strong>, and <strong>participate in class discussion</strong>. Students will also undertake <strong>independent research</strong> as part of the course.
+            </p>
+            <p>Grading breakdown will be as follows:</p>
+            <ul>
+                <li><strong>Project:</strong> <em>75%</em></li>
+                <li><strong>Weekly Summaries:</strong> <em>10%</em>. Fill in using a Google form (link to be posted) <!-- TODO sp27: add new weekly-summary form link --> before class, lightly graded; 
+                    read all assigned papers per class, and pick one for which you share something interesting you took away
+                    (i.e., a short para, even 3-4 lines OK!)—<em>not an LLM-generated summary</em>.  
+                    <em>Skip any four classes.</em></li>
+                <li><strong>Class Participation:</strong> <em>15%</em>. Attending and asking and answering questions, comments, feedback, etc. Depending on class size, class participation could possibly include an in-class presentation of a research paper.</li>
+            </ul>
+        </section>
+
+        <section id="project-requirements">
+            <h2>Project Requirements</h2>
+            <p>
+                The research project can be on any topic in data management, and the expectation is to achieve a <strong>publication-level outcome</strong>. Projects may be done <em>solo or in teams of at most two people</em>; expectations for two-person teams will be correspondingly higher.
+            </p>
+            <p>
+                A strong research project <em>advances the state of the art</em>, is technically interesting/challenging, and addresses an important problem in data management. 
+                Projects may also <em>replicate experimental results</em> from papers we read in class, or other papers in data management.
+            </p>
+            <p><strong>Project milestones</strong> (use any standard database conference template for the proposal and reports; submit all deliverables by email):</p>
+            <ul>
+                <li><strong>5%</strong> — 1-page proposal; due March 1.</li>
+                <li><strong>10%</strong> — 2-page preliminary report; due April 2.</li>
+                <li><strong>60%</strong> — 6-page final project report; due April 30. In-class presentation on April 28.</li>
+            </ul>
+        </section>
+
+        <section id="deliverable-instructions">
+            <h2>Deliverable Instructions</h2>
+            <p>Click each item below to expand the instructions.</p>
+
+            <details class="deliverable">
+                <summary>In-Class Presentation</summary>
+                <div class="deliverable-body">
+                    <p><strong>Format</strong> &mdash; talk is 8 minutes, 2 minutes for questions.</p>
+                    <p>Cover (maybe some of it is not applicable but please make sure you try to cover it if it is applicable):</p>
+                    <ul>
+                        <li>what is the problem</li>
+                        <li>why is it important</li>
+                        <li>what is prior work / what is known / why does it not work</li>
+                        <li>what is your approach / unique angle</li>
+                        <li>why was it difficult / why wasn't it just an engineering exercise</li>
+                        <li>what have you done so far / preliminary results and findings</li>
+                        <li>takeaways, future work (what would it take to make this a paper submission) and conclusions</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="deliverable">
+                <summary>Final Project Report</summary>
+                <div class="deliverable-body">
+                    <p>
+                        Your final project will be due on <strong>Friday April 30th</strong>, anytime. Please send me a project PDF as an email attachment anytime that day, and <strong>not</strong> overleaf, google drive link, &hellip;
+                    </p>
+                    <p>
+                        Your project must be <strong>6 pages of two-column format</strong> from any of the conferences that we've read papers from (including VLDB/SIGMOD/ICDE and others). References and figures can go beyond the 6 pages.
+                    </p>
+                    <p>
+                        Make sure you follow a typical conference paper format of one of the conferences that we've looked at &mdash; and include sections such as (in some reasonable order):
+                    </p>
+                    <ul>
+                        <li>introduction (1&ndash;2 pages),</li>
+                        <li>related work (make sure you cite all relevant related work, just like the papers you've read),</li>
+                        <li>problem formulation / design requirements,</li>
+                        <li>technical details / architecture / design / algorithmic details,</li>
+                        <li>evaluation,</li>
+                        <li>conclusion / takeaways / future work &mdash; also include what would you do if you had a lot more time if you were to bake this into a full research paper.</li>
+                    </ul>
+                    <p>(optionally include a link to source code, URL to try things out, etc.)</p>
+                    <p>
+                        Remember how we read and talked about papers in this class, and aim to be evaluated in the same way. You will be evaluated on whether:
+                    </p>
+                    <ul>
+                        <li>you've argued that the problem is interesting, important, and relevant</li>
+                        <li>you've done a good job of comparing against related work and articulated why prior work and naive approaches don't directly address the problem</li>
+                        <li>you've developed something "cool": a new system, a new algorithm, something that's technically meaty and is novel</li>
+                        <li>you've evaluated against reasonable baselines and shown that your approach does much better</li>
+                        <li>you've done all of the above while writing an easy-to-read paper that doesn't require a lot of background, flows well, introduces concepts early and clearly, doesn't require the reader to do a lot of mental juggling, and has plenty of examples and figures</li>
+                    </ul>
+                    <p>
+                        Please pay special attention to writing a convincing introduction that answers all of the questions above, and then expands on that over the course of the paper.
+                    </p>
+                    <p>
+                        <strong>Writing matters!</strong> A good fraction of the project report score will be how polished the writing is.
+                    </p>
+                    <p>
+                        I recommend having a full draft ready at least 2&ndash;3 days in advance, following passes to revise and edit to sharpen the prose.
+                    </p>
+                    <p>
+                        Finally, while you are more than welcome to use LLMs to identify grammar issues etc., my experience with them is that they are bad at writing, generating very tell-tale signs of AI slop (lack of precision, vague positive statements, typical LLM-type turn of phrase). So I would use them sparingly and carefully, because bad writing will lead to penalties.
+                    </p>
+                </div>
+            </details>
+        </section>
+
+        <section id="history">
+            <h2>History</h2>
+            <p>Previous course offerings:</p>
+            <ul>
+                <li>Spring 2026: <a href="https://cs286berkeley.github.io/sp26/">https://cs286berkeley.github.io/sp26/</a></li>
+                <li>Spring 2024: <a href="https://jhellerstein.github.io/cs286-sp24/">https://jhellerstein.github.io/cs286-sp24/</a></li>
+                <li>Spring 2020: <a href="https://jhellerstein.github.io/cs286-sp24/sp20">https://jhellerstein.github.io/cs286-sp24/sp20</a></li>
+            </ul>
+        </section>
+
+        <section id="syllabus">
+            <h2>Syllabus</h2>
+            <p class="syllabus-note"><strong>Note:</strong> All items on the syllabus are tentative until a week or two prior.</p>
+            <table class="syllabus-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Section</th>
+                        <th>Topic</th>
+                        <th>Lecture Notes</th>
+                        <th>Paper 1</th>
+                        <th>Paper 2</th>
+                        <th>Additional Resources</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Wed, Jan 20</td>
+                        <td>Classics</td>
+                        <td>Architecture</td>
+                        <td></td>
+                        <td><a href="https://courses.cs.washington.edu/courses/cse544/21wi/papers/DBArchitecture.pdf" target="_blank">Architecture of a Database System</a></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Jan 25</td>
+                        <td></td>
+                        <td>Data Models</td>
+                        <td></td>
+                        <td><a href="https://dsf.berkeley.edu/cs286/papers/goesaround-redbook2005.pdf" target="_blank">What Goes Around Comes Around</a></td>
+                        <td><a href="https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf" target="_blank">What Goes Around Comes Around... And Around</a></td>
+                        <td><a href="https://www.seas.upenn.edu/~zives/03f/cis550/codd.pdf" target="_blank">A Relational Model of Data</a></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Jan 27</td>
+                        <td></td>
+                        <td>IBM Legacy</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Feb 1</td>
+                        <td></td>
+                        <td>Berkeley Evolved: Postgres</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Feb 3</td>
+                        <td></td>
+                        <td>Wisconsin Legacy</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr class="no-class">
+                        <td>Mon, Feb 8</td>
+                        <td>Instructor Travel: No Class</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Feb 10</td>
+                        <td>Transactions</td>
+                        <td>CC Schemes</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr class="no-class">
+                        <td>Mon, Feb 15</td>
+                        <td>Holiday: No Class</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Feb 17</td>
+                        <td></td>
+                        <td>CC Evaluation</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Feb 22</td>
+                        <td></td>
+                        <td>Revisiting Isolation Levels</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Feb 24</td>
+                        <td></td>
+                        <td>Serializable Snapshot Isolation</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Mar 1</td>
+                        <td></td>
+                        <td>Modern CC Techniques<br><span class="syllabus-special-note">Project Proposal Due</span></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Mar 3</td>
+                        <td>Query Processing and Optimization</td>
+                        <td>Beyond Selinger</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Mar 8</td>
+                        <td></td>
+                        <td>Extensible Query Optimization</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Mar 10</td>
+                        <td></td>
+                        <td>Scalable Dataframes: Spooky Parallelism</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Mar 15</td>
+                        <td></td>
+                        <td>Adaptive Query Processing</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr class="faculty-retreat">
+                        <td>Wed, Mar 17</td>
+                        <td>Faculty Retreat: No Class</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr class="no-class">
+                        <td>Mon, Mar 22</td>
+                        <td>Spring Recess: No Class</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr class="no-class">
+                        <td>Wed, Mar 24</td>
+                        <td>Spring Recess: No Class</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Mar 29</td>
+                        <td></td>
+                        <td>Approximate Query Processing</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Mar 31</td>
+                        <td></td>
+                        <td>Column Stores<br><span class="syllabus-special-note">Preliminary Report Due Friday, April 2</span></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Apr 5</td>
+                        <td>Miscellaneous</td>
+                        <td>Rethinking Storage</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Apr 7</td>
+                        <td></td>
+                        <td>Recursive Query Processing</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Apr 12</td>
+                        <td></td>
+                        <td>Cloud Data Warehouses</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Apr 14</td>
+                        <td></td>
+                        <td>Data Provenance</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Apr 19</td>
+                        <td></td>
+                        <td>Worst-Case Optimal Joins</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Apr 21</td>
+                        <td></td>
+                        <td>TBD</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Mon, Apr 26</td>
+                        <td></td>
+                        <td>TBD</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Wed, Apr 28</td>
+                        <td></td>
+                        <td><span class="syllabus-special-note">In-Class Presentation (Report due Friday, April 30th)</span></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <footer>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
